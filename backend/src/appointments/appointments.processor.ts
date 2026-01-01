@@ -19,9 +19,9 @@ export class AppointmentsProcessor {
 
     // 1. Log to terminal that we started
     console.log(`\n------------------------------------------------`);
-    console.log(`🚀 [Queue] Processing notification for: ${email}`);
-    console.log(`⏰ Scheduled Time: ${time}`);
-    console.log(`📄 Using Template: ${templateName}`);
+    console.log(`[Queue] Processing notification for: ${email}`);
+    console.log(`Scheduled Time: ${time}`);
+    console.log(`Using Template: ${templateName}`);
 
     try {
       // 2. Simulate processing time (2-second delay for evaluation purposes)
@@ -35,7 +35,7 @@ export class AppointmentsProcessor {
       await this.logRepo.save(log);
 
       // 4. Log to terminal that we finished
-      console.log(`✅ [Queue] Successfully sent notification to ${email}`);
+      console.log(`[Queue] Successfully sent notification to ${email}`);
       console.log(`------------------------------------------------\n`);
 
       // 5. Send Real-time update via WebSockets to Frontend
@@ -47,7 +47,7 @@ export class AppointmentsProcessor {
 
     } catch (error: any) {
       // 6. Handle Failures
-      console.error(`❌ [Queue] Failed to process ${email}: ${error.message}`);
+      console.error(`[Queue] Failed to process ${email}: ${error.message}`);
       
       const log = this.logRepo.create({
         recipient: email,
