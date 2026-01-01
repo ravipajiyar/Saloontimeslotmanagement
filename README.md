@@ -1,5 +1,3 @@
-This is a professional, high-quality README.md designed for your project. It not only explains how to run the code but also highlights the advanced patterns you used (SOLID, Queues, Sockets), which will impress the reviewers.
-
 Salon Pro: Appointment & Bulk Management System
 
 Salon Pro is a high-performance, full-stack application built to manage salon service bookings and asynchronous bulk notifications. This project was developed as a technical task for a Mid-Level Node.js Developer role, focusing on scalable architecture, background job processing, and real-time user updates.
