@@ -140,13 +140,3 @@ SOLID Principles: Logic is strictly separated into Services (Business), Controll
 Graceful Degradation: The UI handles loading states and "Unauthorized" sessions gracefully.
 
 Queue Reliability: Even if the backend crashes, Redis preserves the jobs to ensure no notification is lost.
-
-Collaborators
-
-For this specific technical task, access has been granted to:
-
-bijendra.manandhar@ekbana.info
-
-chattanpaudel@gmail.com
-
-Created by Ravi Pajiyar as a Technical Task Submission.
